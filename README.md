@@ -18,8 +18,4 @@ Respond to HR request of:
 ### Explanation
 [Medium](https://medium.com/p/b3c58f8f7a28?postPublishedType=initial)
 
-### Dashboard
-I have added a screenshot of the dashboard for those who cannot access Power BI
-
-<img width="688" height="794" alt="Screenshot 2026-02-22 171450" src="https://github.com/user-attachments/assets/39a69bbb-07dd-497d-ac55-59a831d902fc" />
 

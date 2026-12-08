@@ -13,7 +13,7 @@ Respond to HR request of:
 
 ### Tools Used
 - Microsoft SQL Server Management Studio 22 for data analysis: [SQL Code](https://github.com/MichaelArellanox/Absenteeism-Analysis/blob/main/SQLQuery1.sql)
-- Microsoft Power BI for data visualization: [Dashboard](https://github.com/MichaelArellanox/Absenteeism-Analysis/blob/main/DashboardP2.pbix)
+- Microsoft Power BI for data visualization: [Interactive Dashboard](https://app.powerbi.com/links/EWYvyv4hee?ctid=68fc2b5c-fc59-4ba9-9852-c77b104b8f6d&pbi_source=linkShare)
 
 ### Explanation
 [Medium](https://medium.com/p/b3c58f8f7a28?postPublishedType=initial)
